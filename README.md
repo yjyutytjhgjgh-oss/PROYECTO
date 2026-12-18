@@ -13,5 +13,11 @@
   <tr>
     <td>PEDRO</td>
     <td><p>index.html</p><p>quienes-somos.html</p><p>horarios.html</p></td>
+    <td>NADA</td>
+  </tr>
+  <tr>
+    <td>FRANZ</td>
+    <td><p>contacto.html</p><p>ubicacion.html</p></td>
+    <td>NADA</td>
   </tr>
 </table>
