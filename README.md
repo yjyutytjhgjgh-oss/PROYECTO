@@ -1,7 +1,4 @@
-> [!CAUTION]
-> ESTE README SERÁ ELIMINADO AL TENER TODOS LOS MIEMBROS DEL GRUPO SUS TRABAJOS CORRESPONDIENTES FINALIZADOS
-
-# CAMBIAR EN VS CODE AL ACABAR
+# CAMBIAR CON GIT EN VS CODE AL ACABAR
 - **Pedro**: <code>index.html</code>, <code>quienes-somos.html</code>, <code>horarios.html</code>.
 * **Franz**: <code>contacto.html</code>, <code>ubicacion.html</code>.
 + **Marilyn**: <code>cursos.html</code>, <code>servicios.html</code>.
@@ -16,7 +13,7 @@
   <tr>
     <td>PEDRO</td>
     <td><p>index.html</p><p>quienes-somos.html</p><p>horarios.html</p></td>
-    <td><p>index.html</p></td>
+    <td>NADA</td>
   </tr>
   <tr>
     <td>FRANZ</td>
