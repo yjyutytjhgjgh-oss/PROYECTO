@@ -27,5 +27,5 @@
   </tr>
 </table>
 
-> [!IMPORTANTE]
-> Key information users need to know to achieve their goal.
+> [!IMPORTANT]
+> LOS ARCHIVOS ELEGIDOS PARA CADA MIEMBRO SON DEFINITIVOS Y NO SE ACEPTAN CAMBIOS
