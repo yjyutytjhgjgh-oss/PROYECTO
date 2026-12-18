@@ -10,4 +10,10 @@
     <th>ARCHIVOS</th>
     <th>HECHO</th>
   </tr>
+  <tr>
+    <td>PEDRO</td>
+    <td>index.html</td>
+    <td>quienes-somos.html</td>
+    <td>horarios.html</td>
+  </tr>
 </table>
