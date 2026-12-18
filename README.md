@@ -20,4 +20,9 @@
     <td><p>contacto.html</p><p>ubicacion.html</p></td>
     <td>NADA</td>
   </tr>
+  <tr>
+    <td>MARILYN</td>
+    <td><p>cursos.html</p><p>servicios.html</p></td>
+    <td>NADA</td>
+  </tr>
 </table>
