@@ -12,6 +12,6 @@
   </tr>
   <tr>
     <td>PEDRO</td>
-    <td>index.html, quienes-somos.html, horarios.html</td>
+    <td><p>index.html</p><p>quienes-somos.html</p><p>horarios.html</p></td>
   </tr>
 </table>
