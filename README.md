@@ -4,3 +4,10 @@
 + **Marilyn**: <code>cursos.html</code>, <code>servicios.html</code>.
 
 ## ESTADO DEL PROYECTO
+<table>
+  <tr>
+    <th>MIEMBROS</th>
+    <th>ARCHIVOS</th>
+    <th>HECHO</th>
+  </tr>
+</table>
