@@ -13,6 +13,5 @@
   <tr>
     <td>PEDRO</td>
     <td>index.html, quienes-somos.html, horarios.html</td>
-    <td></td>
   </tr>
 </table>
