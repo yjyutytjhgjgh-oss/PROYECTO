@@ -16,7 +16,7 @@
   <tr>
     <td>PEDRO</td>
     <td><p>index.html</p><p>quienes-somos.html</p><p>horarios.html</p></td>
-    <td><p>index.html</p></td>
+    <td><p>index.html</p><p>quienes-somos.html</p></td>
   </tr>
   <tr>
     <td>FRANZ</td>
