@@ -21,7 +21,7 @@
   <tr>
     <td>FRANZ</td>
     <td><p>contacto.html</p><p>ubicacion.html</p></td>
-    <td>NADA</td>
+    <td><p>contacto.html</p></td>
   </tr>
   <tr>
     <td>MARILYN</td>
