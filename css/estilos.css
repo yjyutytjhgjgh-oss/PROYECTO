@@ -1,0 +1,991 @@
+/* CSS de index.html (PEDRO) */
+
+/* -- General -- */
+html{
+  background-color: #f0eee9;
+  color: #161613;
+  font-family: Inter, Arial;
+  line-height: 1.6;
+}
+
+body{
+  width: 100%;
+  margin: 0% auto;
+}
+
+/* -- Menú -- */
+header{
+  /* DISPLAY: FLEX; crea un "contenedor" horizontal, en este puedes incluirle más elementos */
+  display: flex;
+  position: sticky;
+  top: 17px;
+  background-color: rgba(251, 250, 247, .92);
+  border: 1px solid #d6d3ca;
+  border-radius: 18px;
+  margin: 2% auto;
+  width: 90%;
+  height: 65px;
+}
+
+/* Parte izquiera */
+.logo{
+  width: 25%;
+  height: 100%;
+}
+
+.logo a{
+  /* ALIGN-ITEMS: CENTER; centra los "objetos" que estén dentro de esa etiqueta, por ejemplo un botón dentro de un div */
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  padding-left: 15px;
+  height: 100%;
+}
+
+.logo a span{
+  color: black;
+  font-weight: bold;
+  margin-left: 3.5%;
+}
+
+/* Parte derecha */
+.buttons{
+  width: 100%;
+  height: 100%;
+}
+
+.buttons nav, .buttons ul{
+  /* JUSTIFY-CONTENT: FLEX-END; mueve los objetos a la derecha del todo 
+     LIST-STYLE: NONE; quita los estilos de viñetas de la lista desordenada */
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0 24px 0 0;
+  list-style: none;
+}
+
+.buttons li{
+  margin-left: 25px;
+}
+
+.buttons a{
+  padding: 5px 10px;
+  text-decoration: none;
+  color: #161613;
+}
+
+.buttons a.activo, .buttons a.activo:hover{
+  background-color: #161613;
+  border: 1px solid #161613;
+  border-radius: 100px;
+  color: #fbfaf7;
+}
+
+.buttons a:hover{
+  background-color: #f0eee9;
+  border: 1px solid #f0eee9;
+  border-radius: 100px;
+}
+
+/* -- Contenido -- */
+
+/* tarjetas principales */
+.principio{
+  /* DISPLAY: GRID; crea un sistema de filas y columnas donde puedes incluirle varias etiquetas div, es configurable mediante grid-auto-columns (columnas automaticas),
+      grid-column (columna donde se va a ubicar el div) y grid-row (fila donde se va a ubicar el div) */
+  display: grid;
+  grid-auto-columns: auto;
+  margin: 2% auto;
+  width: 90%;
+}
+
+.tarjeta1{
+  /* FLEX-DIRECTION: COLUM; hace que lso elemnetos dentro de una columna, sean añadidos a una columna vertical (de arriba abajo) */
+  background-color: #fbfaf7;
+  border: 1px solid #d6d3ca;
+  border-radius: 24px;
+  grid-column: 1;
+  grid-row: 1 / 3;
+  margin-right: 2%;
+  min-width: 0;
+}
+
+.tarjeta1 h1{
+  /* La Font importada incluye "" debido a que es de la API de Google Fonts y se basan en su nombre original */
+  font-family: "Space Grotesk", Arial;
+  font-size: 50px;
+  line-height: 1.12;
+  max-width: 450px;
+  margin-left: 10%;
+}
+
+.texto{
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  margin-top: 10%;
+  margin-left: 10%;
+}
+
+.tarjeta1 p{
+  margin-left: 10%;
+  margin-right: 10%;
+  margin-bottom: 7%;
+}
+
+.tarjeta1 .button{
+  font-weight: 600;
+  background-color: #161613;
+  border: 1px solid #161613;
+  text-decoration: none;
+  border-radius: 100px;
+  color: #fbfaf7;
+  margin-left:10%;
+  padding: 12px 22px;
+}
+
+.tarjeta1 .button2{
+  font-weight: 600;
+  border: 1px solid #161613;
+  text-decoration: none;
+  border-radius: 100px;
+  color: #161613;
+  margin-left: 10%;
+  padding: 12px 22px;
+}
+
+.tarjeta1 .button:hover{
+  background-color: #2337d6;
+  border-color: #2337d6;
+  color: #ffffff;
+}
+
+.tarjeta1 .button2:hover{
+  background-color: #d4f35a;
+  border-color: #161613;
+}
+
+mark{
+  background-color: #d4f35a;
+  padding: 0px 2px;
+  border-radius: 6px;
+}
+
+.tarjeta2{
+  background-color: #2337d6;
+  border: 1px solid #d6d3ca;
+  border-radius: 24px;
+  grid-column: 2;
+  grid-row: 1;
+  margin-bottom: 4%;
+  width: 100%;
+}
+
+.tarjeta3{
+  background-color: #161613;
+  border-color: #161613;
+  border-radius: 24px;
+  color: #fbfaf7;
+  grid-column: 2;
+  grid-row: 2;
+}
+
+.tarjeta3 p{
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 12.8px;
+  text-transform: uppercase;
+  letter-spacing: 0.64px;
+  margin-left: 5%;
+  margin-top: 5%;
+  color: #d4f35a;
+}
+
+.tarjeta3 ol{
+  /* LIST-STYLE-POSITION: INSIDE; indica donde se colocará el marcador en una lista */
+  list-style-position: inside;
+}
+
+.tarjeta3 li{
+  padding: 8.8px 0px;
+  border-top: 1px solid #3a3a34;
+  width: 92%;
+}
+
+/* Quiénes somos */
+.quienes-somos{
+  font-family: "Space Grotesk", Arial;
+  width: fit-content;
+  margin-top: 72px;
+  margin: 2% auto;
+  width: 90%;
+}
+
+.quienes-somos p{
+  color: #3a3a34;
+}
+
+.quienes-somos a{
+  color: #2337d6;
+}
+
+/* Cursos destacados */
+.cursos-destacados{
+  font-family: "Space Grotesk", Arial;
+  width: fit-content;
+  margin-top: 72px;
+  margin: 2% auto;
+  width: 90%;
+}
+.cursos-destacados div{
+  display: grid;
+}
+
+/* Curso 1: Montaje */
+.montaje{
+  background-color: #fbfaf7;
+  border: 1px solid #d6d3ca;
+  border-radius: 24px;
+  padding: 24px 5% 28px;
+  grid-column: 1;
+  grid-row: 1;
+  margin-right: 3%;
+  min-width: 0;
+}
+
+.montaje h3, .montaje .info, .montaje .info2 , .montaje .precio, .montaje .button2{
+  margin-top: 0%;
+}
+
+.montaje .info{
+  list-style-position: inside;
+  border-bottom: 1px solid #d6d3ca;
+  padding-bottom: 14px;
+  margin-bottom: 16px;
+}
+
+.montaje .info2{
+  margin: 0 0 16px;
+}
+
+.montaje .info2 dt{
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+}
+
+.montaje .info2 div{
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
+.montaje .button2{
+  border: 1px solid #161613;
+  color: #161613;
+  border-radius: 100px;
+  padding: 12px 22px;
+  text-decoration: none;
+}
+
+.montaje .button2:hover{
+  background-color: #d4f35a;
+  border-color: #3a3a34;
+}
+
+/* Curso 2: Instalacion */
+.instalacion{
+  background-color: #fbfaf7;
+  border: 1px solid #d6d3ca;
+  border-radius: 24px;
+  padding: 24px 5% 28px;
+  grid-column: 2;
+  grid-row: 1;
+  min-width: 0;
+}
+
+.instalacion h3, .instalacion .info, .instalacion .info2, .instalacion .precio, .instalacion .button2{
+  margin-top: 0%;
+}
+
+.instalacion .info{
+  list-style-position: inside;
+  border-bottom: 1px solid #d6d3ca;
+  padding-bottom: 14px;
+  margin-bottom: 16px;
+}
+
+.instalacion .info2{
+  margin: 0 0 16px;
+}
+
+.instalacion .info2 dt{
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+}
+
+.instalacion .info2 div{
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
+.instalacion .button2{
+  border: 1px solid #161613;
+  color: #161613;
+  border-radius: 100px;
+  padding: 12px 22px;
+  text-decoration: none;
+}
+
+.instalacion .button2:hover{
+  background-color: #d4f35a;
+  border-color: #3a3a34;
+}
+
+/* Servicios principales */
+.servicios-principales{
+  margin: 2% auto;
+  width: 90%;
+}
+.servicios-principales div{
+  display: grid;
+}
+
+.servicios-principales div a{
+  color: #2337d6;
+  margin-top: 5%;
+}
+
+/* Montaje a medida*/
+.montaje-medida{
+  background-color: #fbfaf7;
+  border: 1px solid #d6d3ca;
+  border-radius: 24px;
+  grid-column: 1;
+  grid-row: 1;
+  margin-right: 3%;
+  padding: 5px 5% 5px;
+}
+
+.reparacion{
+  background-color: #fbfaf7;
+  border: 1px solid #d6d3ca;
+  border-radius: 24px;
+  grid-column: 2;
+  grid-row: 1;
+  padding: 5px 5% 5px;
+}
+
+.mantenimiento{
+  background-color: #fbfaf7;
+  border: 1px solid #d6d3ca;
+  border-radius: 24px;
+  grid-column: 3;
+  grid-row: 1;
+  margin-left: 3%;
+  padding: 5px 5% 5px;
+}
+
+/* Footer */
+footer{
+  position: absolute;
+  left: 0;
+  width: 100%;
+  padding: 24px 24px;
+  box-sizing: border-box;
+  background-color: #161613;
+  color: #f0eee9;
+}
+
+footer div{
+  display: grid;
+  width: 0% auto;
+  align-items: center;
+}
+
+footer div .info{
+  grid-column: 1;
+  grid-row: 1;
+}
+
+footer div .info2{
+  grid-column: 2;
+  grid-row: 1;
+}
+
+footer div .info3{
+  grid-column: 3;
+  grid-row: 1;
+}
+
+footer div a{
+  color: #d4f35a;
+}
+
+/* CSS de quienes-somos.html (PEDRO) */
+
+/* Quiénes somos */
+.quienes-somos2{
+  font-family: "Space Grotesk", Arial, sans-serif;
+  margin: 2% auto;
+  width: 90%;
+}
+
+.quienes-somos2 h1{
+  font-size: 64px;
+  line-height: 1.12;
+}
+
+.quienes-somos2 p{
+  color: #5c5b54;
+  margin-top: -1.5%;
+}
+
+/* La empresa */
+.la-empresa2{
+  font-family: "Space Grotesk", Arial, sans-serif;
+  margin: 2% auto;
+  width: 90%;
+}
+
+.la-empresa2 h2{
+  font-size: 25px;
+}
+
+.la-empresa2 p{
+  color: #5c5b54;
+  margin-top: -1.5%;
+  width: 50%;
+}
+
+/* Nuestros valores */
+.nuestros-valores2{
+  display: grid;
+  font-family: "Space Grotesk", Arial, sans-serif;
+  margin: 2% auto;
+  width: 90%;
+}
+
+.nuestros-valores2 h2{
+  grid-column: 1 / 4;
+  grid-row: 1
+  
+}
+
+.nuestros-valores2 .profesionalidad2{
+  font-family: Arial, sans-serif;
+  background-color: #fbfaf7;
+  border: 1px solid #d6d3ca;
+  border-radius: 20px;
+  grid-column: 1;
+  grid-row: 2;
+  margin-right: 3%;
+  padding-left: 4%;
+}
+
+.nuestros-valores2 .confianza2{
+  font-family: Arial, sans-serif;
+  background-color: #fbfaf7;
+  border: 1px solid #d6d3ca;
+  border-radius: 20px;
+  grid-column: 2;
+  grid-row: 2;
+  padding-left: 4%;
+}
+
+.nuestros-valores2 .cercania2{
+  font-family: Arial, sans-serif;
+  background-color: #fbfaf7;
+  border: 1px solid #d6d3ca;
+  border-radius: 20px;
+  grid-column: 3;
+  grid-row: 2;
+  margin-left: 3%;
+  padding-left: 4%;
+}
+
+/* El equipo */
+.el-equipo2{
+  display: grid;
+  font-family: "Space Grotesk", Arial, sans-serif;
+  margin: 2% auto;
+  width: 90%;
+}
+
+.el-equipo2 h2{
+  grid-column: 1 / 4;
+  grid-row: 1
+}
+
+.el-equipo2 .direccion2{
+  font-family: Arial, sans-serif;
+  background-color: #fbfaf7;
+  border: 1px solid #d6d3ca;
+  border-radius: 20px;
+  grid-column: 1;
+  grid-row: 2;
+  margin-right: 3%;
+  padding-left: 4%;
+}
+.el-equipo2 .profesorado2{
+  font-family: Arial, sans-serif;
+  background-color: #fbfaf7;
+  border: 1px solid #d6d3ca;
+  border-radius: 20px;
+  grid-column: 2;
+  grid-row: 2;
+  margin-right: 3%;
+  padding-left: 4%;
+}
+
+.el-equipo2 .servicio-tecnico2{
+  font-family: Arial, sans-serif;
+  background-color: #fbfaf7;
+  border: 1px solid #d6d3ca;
+  border-radius: 20px;
+  grid-column: 3;
+  grid-row: 2;
+  margin-right: 3%;
+  padding-left: 4%;
+}
+
+.el-equipo2 .administracion2{
+  font-family: Arial, sans-serif;
+  background-color: #fbfaf7;
+  border: 1px solid #d6d3ca;
+  border-radius: 20px;
+  grid-column: 4;
+  grid-row: 2;
+  padding-left: 4%;
+}
+
+/* Instalaciones */
+.instalaciones2{
+  display: grid;
+  font-family: "Space Grotesk", Arial, sans-serif;
+  margin: 2% auto;
+  width: 90%;
+}
+
+.instalaciones2 h2{
+  grid-column: 1 / 4;
+  grid-row: 1
+}
+
+.instalaciones2 .dos-aulas2{
+  font-family: Arial, sans-serif;
+  background-color: #fbfaf7;
+  border: 1px solid #d6d3ca;
+  border-radius: 20px;
+  grid-column: 1;
+  grid-row: 2;
+  margin-right: 3%;
+  padding-left: 4%;
+}
+.instalaciones2 .taller2{
+  font-family: Arial, sans-serif;
+  background-color: #fbfaf7;
+  border: 1px solid #d6d3ca;
+  border-radius: 20px;
+  grid-column: 2;
+  grid-row: 2;
+  margin-right: 3%;
+  padding-left: 4%;
+}
+
+.instalaciones2 .recepcion2{
+  font-family: Arial, sans-serif;
+  background-color: #fbfaf7;
+  border: 1px solid #d6d3ca;
+  border-radius: 20px;
+  grid-column: 3;
+  grid-row: 2;
+  margin-right: 3%;
+  padding-left: 4%;
+}
+
+/* CSS de horarios.html (PEDRO) */
+
+/* Horarios */
+.horarios3{
+  margin: 2% auto;
+  width: 90%;
+}
+
+.horarios3 h1{
+  font-family: "Space Grotesk", Arial, sans-serif;
+  font-size: 35px;
+  margin-top: 5%;
+}
+
+.horarios3 p{
+  color: #5c5b54;
+  margin-top: -2%;
+}
+
+/* Cursos */
+.cursos3{
+  margin: 2% auto;
+  width: 90%;
+}
+
+.cursos3 table{
+  /* BOX-SHADOW: dibuja una sombra sin estar difumnada alrededor de la tabla (usado para simular el borde) */
+  background-color: #fbfaf7;
+  box-shadow: 0 0 0 1px #d6d3ca;
+  border-collapse: collapse;
+  border-radius: 24px;
+  width: 100%;
+}
+
+.cursos3 th{
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 13px;
+  text-transform: uppercase;
+  border-bottom: 1px solid #d6d3ca;
+  color: #5c5b54;
+  text-align: left;
+  padding: 1% 2%;
+}
+
+.cursos3 td{
+  padding: 1% 2%;
+  border-bottom: 1px solid #d6d3ca;
+}
+
+.cursos3 .curso{
+  font-weight: bold;
+}
+
+/* Lo uso para quitar el borde de la última fila */
+.cursos3 tr:last-child td{
+  border-bottom: none;
+}
+
+.cursos3 tr:hover td{
+  background-color: rgba(212, 243, 90, 0.3);
+}
+
+/* Atención y taller */
+.taller3{
+  margin: 2% auto;
+  width: 90%;
+}
+
+.taller3 table{
+  background-color: #fbfaf7;
+  box-shadow: 0 0 0 1px #d6d3ca;
+  border-collapse: collapse;
+  border-radius: 24px;
+  width: 100%;
+}
+
+.taller3 th{
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 13px;
+  text-transform: uppercase;
+  border-bottom: 1px solid #d6d3ca;
+  color: #5c5b54;
+  text-align: left;
+  padding: 1% 2%;
+}
+
+.taller3 td{
+  padding: 1% 2%;
+  border-bottom: 1px solid #d6d3ca;
+}
+
+.taller3 .dia{
+  font-weight: bold;
+}
+
+.taller3 tr:last-child td{
+  border-bottom: none;
+}
+
+.taller3 tr:hover td{
+  background-color: rgba(212, 243, 90, 0.3);
+}
+
+/* CSS DE FRANZ (CONTACTOS) */
+/* CONTENEDOR DE LOS 3 CUADRADOS */
+.contactos {
+  display: flex; /*Coloca los cuadrados en fila*/
+  gap: 2%; /*Separa los cuadrados de forma mas simple*/
+  margin-top: 30px;
+}
+/*CADA CUADRADO*/
+.cuadrado{
+  flex: 1;
+  padding: 25px 40px;
+  border: 1px solid #dddddd;
+  border-radius: 25px;
+  background-color: #ffffff;
+}
+/*TITULOS DE CONTACTO*/
+.cuadrado h2{
+  font-size: 25px;
+  margin-bottom: 20px;
+}
+/*TEXTO DE CONTACTO*/
+.cuadrado p{
+  font-size: 20px;
+  color: #333333;
+}
+
+/*CSS FRANZ (UBICACION)*/
+.mapa { 
+  height: 320px; 
+  border: 20px solid black; 
+  margin: 2% auto;
+  width: 100%;
+}
+.ubi1{
+  height: auto; 
+  border: 1px solid black; 
+  border-radius: 20px;
+  background-color: white;
+  padding-left: 1%;
+  margin: 2% auto;
+  width: 90%;
+}
+
+.localizacion{
+  margin: 2% auto;
+  width: 90%;
+}
+
+.servicios{
+  margin: 2% auto;
+  width: 90%;
+}
+
+.servicios .tecnicos h1{
+  font-family: "Space Grotesk", Arial, sans-serif;
+  font-size: 64px;
+  padding-bottom: 0px;
+  margin-bottom: 0px;
+}
+
+.servicios .tecnicos p{
+  font-family: Inter, Arial, sans-serif;
+  color: rgb(92, 91, 84);
+  font-size: 16px;
+}
+
+.servicios .hacemos h2{
+  font-family: "Space Grotesk", Arial, sans-serif;
+  font-size: 34.53px;
+  padding-top: 40px;
+}
+
+.servicios .hacemos p{
+  font-family: Inter, Arial, sans-serif;
+  font-size: 16px;
+  color: rgb(92, 91, 84);
+}
+
+.servicios .tarjetas{
+  display: grid;
+}
+
+.servicios .tarjetas .montaje, .reparacion, .mantenimiento, .software, .componentes{
+  padding-bottom: 25.6px;
+  padding-left: 25.6px;
+  padding-right: 25.6px;
+  background-color: #fbfaf7;
+  border: 1px solid #d6d3ca;
+  border-radius: 24px;
+}
+
+.servicios .boton{
+  background-color: #fbfaf7;
+  border: 1px solid #d6d3ca;
+  border-radius: 24px;
+}
+
+.servicios .tarjetas .montaje{
+  grid-column: 1;
+  grid-row: 1;
+}
+
+.servicios .tarjetas .reparacion{
+  grid-column: 2;
+  grid-row: 1;
+}
+
+.servicios .tarjetas .mantenimiento{
+  grid-column: 3;
+  grid-row: 1;
+  margin-right: 7.625px;
+}
+
+.servicios .tarjetas .software{
+  grid-column: 4;
+  grid-row: 1;
+}
+
+.servicios .tarjetas .componentes{
+  grid-column: 1;
+  grid-row: 2;
+  margin-top: 3%;
+  margin-right: 3%;
+}
+
+.servicios .precio{
+  font-family: "Space Grotesk", Arial, sans-serif;
+  font-weight: bold;
+}
+
+.servicios .boton{
+  border: 1px solid #161613;
+  color: #161613;
+  border-radius: 100px;
+  padding: 12px 22px;
+  text-decoration: none;
+}
+
+.servicios .boton:hover{
+  background-color: #d4f35a;
+  border-color: #161613;
+}
+
+.servicios a{
+  padding: 5px 10px;
+  text-decoration: none;
+  color: #161613;
+}
+
+.maincurso{
+  margin: 2% auto;
+  width: 90%;
+}
+
+.maincurso h1{
+  font-family: "Space Grotesk", Arial, sans-serif;
+  font-size: 64px;
+  margin: 0%;
+}
+
+.maincurso p{
+  font-family: "Space Grotesk", Arial, sans-serif;
+  color: rgb(92, 91, 84);
+  margin-bottom: 24px;
+}
+
+.principiocurso h2{
+  grid-column: 1 / -1;
+  grid-row: 1;
+  font-family: "Space Grotesk", Arial, sans-serif;
+  font-size: 34.5px;
+  margin: 0 0 16px;
+}
+
+.principiocurso{
+  display: grid;
+}
+
+.principiocurso article{
+  background-color: #fbfaf7;
+  border: 1px solid #d6d3ca;
+  border-radius: 20px;
+  padding: 20px;
+  margin: 0 12px 12px 0;
+}
+
+.principiocurso .curso{
+  grid-column: 1;
+  grid-row: 2;
+}
+
+.principiocurso .instalacion{
+  grid-column: 2;
+  grid-row: 2;
+}
+
+.principiocurso .equipos{
+  grid-column: 1;
+  grid-row: 3;
+}
+
+.principiocurso h3{
+  font-family: "Space Grotesk", Arial, sans-serif;
+  font-size: 17px;
+  color: rgb(22, 22, 19);
+  margin: 0 0 8px;
+}
+
+.principiocurso article p{
+  font-family: Inter, Arial, sans-serif;
+  font-size: 14.4px;
+  color: rgb(92, 91, 84);
+  margin: 0 0 14px;
+}
+
+.principiocurso dl{
+  overflow: hidden;
+  margin: 0 0 16px;
+}
+
+.principiocurso dt{
+  float: left;
+  clear: left;
+  width: 35%;
+  box-sizing: border-box;
+  line-height: 20px;
+  padding: 10px 0;
+  border-top: 1px solid rgb(92, 91, 84);
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 12.8px;
+  text-transform: uppercase;
+  color: rgb(92, 91, 84);
+}
+
+.principiocurso dd{
+  box-sizing: border-box;
+  margin: 0 0 0 35%;
+  line-height: 20px;
+  padding: 10px 0;
+  border-top: 1px solid rgb(92, 91, 84);
+  text-align: right;
+  font-family: Inter, Arial, sans-serif;
+  font-size: 13.6px;
+  color: rgb(22, 22, 19);
+}
+
+.principiocurso .precio{
+  margin: 0 0 16px;
+}
+
+.principiocurso mark{
+  background-color: #d4f35a;
+  color: rgb(22, 22, 19);
+  font-family: Inter, Arial, sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 3px 10px;
+  border-radius: 8px;
+}
+
+.principiocurso .boton{
+  border: 1px solid #161613;
+  color: #161613;
+  border-radius: 100px;
+  padding: 12px 22px;
+  text-decoration: none;
+  font-family: Inter, Arial, sans-serif;
+  font-size: 13.6px;
+  font-weight: 600;
+}
+
+.principiocurso .boton:hover{
+  background-color: #d4f35a;
+  border-color: #161613;
+}
